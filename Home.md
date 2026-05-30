@@ -1,7 +1,7 @@
 세끼줍쇼 프로젝트 위키 홈입니다.
 
 ## 기반 작업
-- 기획 의도
+- [기획 의도](https://github.com/boostcampwm-snu-2026-1/no-title-yeonu-kim/wiki/%EA%B8%B0%ED%9A%8D-%EC%9D%98%EB%8F%84)
 - 기획 명세서
 - ERD 명세서
 - API 명세서
