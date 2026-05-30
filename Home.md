@@ -2,7 +2,7 @@
 
 ## 기반 작업
 - [기획 의도](https://github.com/boostcampwm-snu-2026-1/no-title-yeonu-kim/wiki/%EA%B8%B0%ED%9A%8D-%EC%9D%98%EB%8F%84)
-- 기획 명세서
+- [기획 명세서](https://github.com/boostcampwm-snu-2026-1/no-title-yeonu-kim/wiki/%EA%B8%B0%ED%9A%8D-%EB%AA%85%EC%84%B8%EC%84%9C)
 - ERD 명세서
 - API 명세서
 
